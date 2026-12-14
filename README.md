@@ -4,6 +4,8 @@
 
 論文用の図、研究発表スライドに載せる図、単体で読める画像に対応しています。図中の文言とfigure legendは英語で作成します。書体や線はNature系の研究図にそろえ、文字の大きさと情報量は用途に合わせます。
 
+処理経路や実験のタイミングを示す図には[TikZ](outputs/scientific-figure-design/references/technical-flow.md)を使います。組版にはTectonicまたはTikZとstandaloneを含むLaTeX環境が必要です。手法の説明から模式図を作成し、編集用のTeXソースも残します。
+
 ## インストール
 
 Codexのチャットに次の依頼を貼り付けてください。
@@ -30,6 +32,12 @@ python3 "${CODEX_HOME:-$HOME/.codex}/skills/.system/skill-installer/scripts/inst
 
 ```text
 $scientific-figure-design 添付のERPデータから、Pzの標準刺激と標的刺激の波形を比較してください。参加者IDで条件を対応づけ、刺激後300–500 msの平均振幅の参加者内差も示してください。Nature本誌の1段幅のPDFと英文のfigure legendが必要です。
+```
+
+**解析パイプラインを描く**
+
+```text
+$scientific-figure-design 添付した手法の説明をもとに、刺激提示と記録のタイミング、データが解析に渡るまでの流れを論文用に図示してください。
 ```
 
 **単体で読める画像を作る**
