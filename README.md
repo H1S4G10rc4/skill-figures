@@ -11,14 +11,14 @@
 Codexのチャットに次の依頼を貼り付けてください。
 
 ```text
-$skill-installer https://github.com/H1S4G10rc4/fig_skill/tree/main/outputs/scientific-figure-design にあるスキルをインストールしてください。
+$skill-installer https://github.com/H1S4G10rc4/skill-figures/tree/main/outputs/scientific-figure-design にあるスキルをインストールしてください。
 ```
 
 macOS・Linuxでターミナルからインストールする場合は、Codex付属のインストーラーを使えます。
 
 ```bash
 python3 "${CODEX_HOME:-$HOME/.codex}/skills/.system/skill-installer/scripts/install-skill-from-github.py" \
-  --repo H1S4G10rc4/fig_skill \
+  --repo H1S4G10rc4/skill-figures \
   --path outputs/scientific-figure-design
 ```
 
