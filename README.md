@@ -6,6 +6,30 @@
 
 処理経路や実験のタイミングを示す図には[TikZ](outputs/scientific-figure-design/references/technical-flow.md)を使います。組版にはTectonicまたはTikZとstandaloneを含むLaTeX環境が必要です。手法の説明から模式図を作成し、編集用のTeXソースも残します。
 
+## 問いに合わせた図の選び方
+
+同じ反応時間でも、参加者ごとの変化を読むときは対応線、遅い試行まで含めた違いを見るときは累積分布や分位点差を使います。フォレストプロットは共通尺度の効果推定値と区間、箱ひげ図は四分位の比較に向きます。
+
+![反応時間の対応線、累積分布、分位点差と神経活動のラスタ、ヒートマップ、極座標図](outputs/scientific-figure-design/assets/field-examples/plot-gallery.png)
+
+すべて模擬データです。[6図の読み方と英文キャプション](outputs/scientific-figure-design/references/plot-gallery.md)と[再生成用のPythonコード](outputs/scientific-figure-design/scripts/figure_gallery.py)を用意しました。
+
+## TikZで描いた3つの作例
+
+[視線計の校正](outputs/scientific-figure-design/assets/calibration.tex)では、許容誤差を超えるとカメラを調整して校正に戻ります。
+
+![ひし形の条件判定と校正に戻る経路](outputs/scientific-figure-design/assets/flow-previews/calibration.png)
+
+[負帰還](outputs/scientific-figure-design/assets/feedback.tex)では、位置の測定値を破線で加算点へ戻します。
+
+![目標と位置の推定値の差を制御器に送るブロック図](outputs/scientific-figure-design/assets/flow-previews/feedback.png)
+
+[刺激の時間図](outputs/scientific-figure-design/assets/timing.tex)では、手がかりの終了から標的の開始までを共通の時間軸で読み取れます。
+
+![手がかりと標的の間に200 msの空白がある時間図](outputs/scientific-figure-design/assets/flow-previews/timing.png)
+
+各TeXを[共通スタイル](outputs/scientific-figure-design/assets/technical-flow.tex)と同じフォルダに置きます。[組版手順](outputs/scientific-figure-design/references/technical-flow.md)に沿って論文用と投影用を切り替えられます。
+
 ## インストール
 
 Codexのチャットに次の依頼を貼り付けてください。
