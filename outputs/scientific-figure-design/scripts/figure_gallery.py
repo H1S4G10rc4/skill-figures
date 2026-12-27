@@ -104,7 +104,7 @@ def tuning(ax, deg, counts):
     rate = np.r_[counts, counts[0]] / 10
     ax.set_theta_zero_location("E")
     ax.set_thetagrids([0, 90, 180, 270])
-    ax.set_rgrids([10, 20], angle=145)
+    ax.set_rgrids([10, 20], angle=215, ha="center", va="center")
     ax.set_ylim(0, 25)
     ax.grid(color=PALE, linewidth=.7)
     ax.spines["polar"].set_color(GREY)
@@ -151,6 +151,9 @@ def main(dest):
     fig.savefig(dest / "gallery.png", dpi=215)
     fig.savefig(dest / "gallery.pdf")
     plt.close(fig)
+    # Projected examples get larger labels than the six-panel paper figure.
+    plt.rcParams.update({"font.size": 11.5, "xtick.labelsize": 9.5,
+                         "ytick.labelsize": 9.5, "legend.fontsize": 10})
     for i, stem in enumerate(["paired", "ecdf", "shift"]):
         fig, ax = plt.subplots(figsize=(4.4, 2.85), layout="constrained")
         draw(fig, ax, i, data)
